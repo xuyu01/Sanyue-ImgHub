@@ -21,7 +21,7 @@ export default {
     // Logo链接地址
     href: {
       type: String,
-      default: 'https://github.com/MarSeventh/CloudFlare-ImgBed'
+      default: 'https://img.xuyu.xx.kg'
     },
     // 链接打开方式
     target: {
